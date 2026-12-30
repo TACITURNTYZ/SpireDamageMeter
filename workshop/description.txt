@@ -28,3 +28,7 @@ A compact, animated dark-gold glass damage overlay anchored top-right for 1–4 
 
 [h3]安全声明[/h3]
 纯 C# 只读事件监听 + Godot 原生 UI 绘制：无动态加载、无外部资源包、无联网请求、无外部进程调用。
+
+[h3]开源地址 / Source Code[/h3]
+[url=https://github.com/TACITURNTYZ/SpireDamageMeter]https://github.com/TACITURNTYZ/SpireDamageMeter[/url]
+欢迎反馈问题、建议或 Star！ / Issues, feedback, and stars are welcome!
