@@ -1,0 +1,12 @@
+{
+  "id": "SpireDamageMeter",
+  "name": "Spire Damage Meter / 尖塔伤害统计",
+  "author": "SpireDamageMeter",
+  "version": "1.0.0",
+  "min_game_version": "0.111.1",
+  "description": "Compact top-right dark-gold glass damage overlay for 1-4 players. Displays current combat and run total damage with character portraits, smart duplicate-character colors, animated sorting, and smooth transitions. Client-side display-only (multiplayer compatible without requiring teammates to install).",
+  "has_dll": true,
+  "has_pck": false,
+  "affects_gameplay": false,
+  "dependencies": []
+}

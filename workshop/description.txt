@@ -1,0 +1,30 @@
+[h2]Spire Damage Meter / 尖塔伤害统计[/h2]
+
+紧凑美观的《杀戮尖塔 2》右上角深邃暗金玻璃风伤害统计面板。
+支持 1–4 人联机，纯本地显示（[b]affects_gameplay: false[/b]），队友无需安装即可一起游玩，不影响原版联机同步。
+
+[h3]主要特性[/h3]
+[list]
+[*][b]上下双栏独立缩放[/b]：上方显示「本场战斗」（战后保留至下一场开始），下方显示「整局累计」。两栏各自以本区最高伤害为 100% 线性缩放，直观对比输出差距。
+[*][b]角色头像与智能配色[/b]：复用游戏原生角色图标；不同角色优先使用主题色，多人选择相同角色时自动切换高对比区分色，并附带外框色环与槽位角标（1–4），一眼分清每个人。
+[*][b]全程丝滑动画过渡[/b]：实时按伤害从高到低平滑换位排序，进度条宽度、数值滚动、受击微光、当前行动回合指示灯（联机中未结束回合的队友脉冲提示）以及展开/收起均带缓动动画。
+[*][b]精准有效伤害口径[/b]：仅统计敌人实际扣除的未格挡血量（不含格挡与溢出 Overkill），支持斩杀最后一击、中毒（Poison / 催化剂 Accelerant）、厄运（Doom 处决前真实剩余血量）与召唤物（如 Osty）的精准归属。
+[*][b]悬停详情 Tooltip[/b]：鼠标悬停任意行可在面板左侧平滑弹出详情卡，显示玩家昵称、角色名、伤害占比%、最高单次伤害及直伤/中毒/厄运/召唤拆解。
+[*][b]安全清空按钮[/b]：仅在一局游戏结束后（胜利/失败/放弃，含联机房主与客户端）解锁，对局过程中严格禁用。
+[*][b]自动适配与快捷键[/b]：自动避让顶栏与右上角按钮，支持 1–4 人自适应高度（超过 4 人 Mod 联机自动可滚动），按 [b]F7[/b] 快速展开/收起为贴边小胶囊，中/英文自动跟随游戏语言。
+[/list]
+
+[h3]English Overview[/h3]
+A compact, animated dark-gold glass damage overlay anchored top-right for 1–4 players in Slay the Spire 2.
+[list]
+[*][b]Client-side & Display-only[/b] ([code]affects_gameplay: false[/code], no [code].pck[/code]): teammates do not need to install it.
+[*][b]Dual independently scaled bars[/b]: Current Combat (retained until the next combat starts) & Run Total.
+[*][b]Smart portraits & colors[/b]: uses native character icons and signature theme colors, automatically picking high-contrast distinct colors + slot badges (1–4) for duplicate characters.
+[*][b]Smooth animations[/b]: animated descending rank reordering, bar width tween, number count-up, hit glow burst, active-turn indicator pip, and smooth expand/collapse ([b]F7[/b]).
+[*][b]Accurate effective damage[/b]: unblocked HP lost only (no overkill), including killing blows, Poison (with Accelerant & multi-player proportional attribution), Doom executions, and Summon/Pet damage.
+[*][b]End-of-run clear button[/b]: locked during active runs and unlocked after victory, defeat, or abandon.
+[*][b]Hover tooltip & auto-locale[/b]: detailed breakdown on hover; automatically follows English / Chinese game language.
+[/list]
+
+[h3]安全声明[/h3]
+纯 C# 只读事件监听 + Godot 原生 UI 绘制：无动态加载、无外部资源包、无联网请求、无外部进程调用。

@@ -1,0 +1,13 @@
+{
+  "title": "Spire Damage Meter / 尖塔伤害统计",
+  "description": "Compact dark-gold glass damage overlay anchored top-right for 1-4 players (client-side, display-only, teammates do not need to install). See description.txt for full details.",
+  "visibility": "public",
+  "changeNote": "Initial release v1.0.0",
+  "tags": [
+    "UI",
+    "Quality of Life",
+    "Multiplayer"
+  ],
+  "dependencies": [],
+  "contentDescriptors": []
+}

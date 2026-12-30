@@ -1,0 +1,20 @@
+# Build outputs
+bin/
+obj/
+*.dll
+*.pdb
+*.deps.json
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+# ModUploader local tracking / logs
+mod-uploader.log
+workshop/uploaded_content.txt
+workshop/content/*.dll
